@@ -1,7 +1,5 @@
 # ai-cluster-optics-capacity-planner
 
-Maintained by: codex-daily-routine
-
 A deterministic capacity planner for AI-cluster optical networking. It estimates east-west
 bandwidth, transceiver count, optical power and rough optics spend from GPU count,
 oversubscription and link-rate assumptions.
